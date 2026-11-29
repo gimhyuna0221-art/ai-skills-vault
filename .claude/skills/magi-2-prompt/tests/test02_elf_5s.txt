@@ -1,0 +1,30 @@
+[REFERENCES]
+@image1 = real film photograph of the elf queen: her exact face, eyes, crown, star earrings, choker, and the photographic film quality of the image. Highest priority for face and texture.
+@image2 = character sheet of the same elf queen: silver hair length and straightness, body proportions, the full sheer silver-thread crystal-leaf gown front and back, crown, star earrings, wide silver filigree choker with one large blue marquise stone and a small drop. Ignore the grey studio background, the sheet layout and the long chain necklace in the bottom-right panel.
+@image3 = location plate: the moonlit willow riverside clearing. Copy its layout, willows, fallen mossy trunk, river and cold moonlight. It has no people; add only the elf queen.
+REF LOCK: face from @image1 > costume and jewelry from @image2 > location from @image3. Exactly one person on screen.
+
+[SUBJECT]
+The elf queen: a tall pale elf woman, early 20s in appearance, long straight platinum-silver hair to her hips, pointed elf ears, pale blue eyes, a small teardrop jewel on her forehead hanging from a silver filigree crown set with blue marquise stones, six-pointed silver star earrings, a wide silver filigree jeweled choker with one large blue marquise stone and a small drop, a floor-length sheer silver-thread gown embroidered with crystal leaves. She is a real actress in a costume on a practical film set, not CGI. Starts standing in the open center of the clearing, three-quarter back to camera, looking toward the river. Inner task: she has sensed a human intruder behind her; she wants him gone before the forest notices him, and hides that she is afraid for him.
+
+[SETTING]
+The willow riverside clearing from @image3, deep in an ancient forest at night. Single light source: cold silver-blue moonlight from high camera-right, raking through the hanging willow branches. Thin low mist only over the black river behind her. The fallen mossy trunk on the right of frame is the spatial anchor.
+
+[TIMELINE] 5.0s, continuous one-take, no cuts.
+0.0-2.0s: LOW ANGLE MEDIUM-WIDE SHOT from behind the ferns. She stands still facing the river. T+0.5 — her hand stops brushing a willow branch; T+0.9 — half a breath held, her shoulders go still; T+1.4 — her head turns slowly over her right shoulder, eyes arriving last.
+2.0-5.0s: Her eyes find the lens and hold, chin slightly lowered, cold and steady. T+2.6 — the elf queen says in Korean, (low, quiet, calm and cold, not shouting, a short pause between the two sentences): "도라가. 여긴 안 대." Lip sync. T+4.2 — her lips close; the hardness stays in the eyes but her brow softens for a fraction, a trace of worry. Final frame: medium close-up, her face over her shoulder, eyes on the lens, crown and star earring catching the moonlight, mouth closed.
+
+[CAMERA]
+Slow steady dolly push-in from low medium-wide to medium close-up across the full 5 seconds, rising gently from fern height to just below her eye line, focus pulling from the ferns to her eyes by 2.0s, background willows falling into soft blur. Ends framing her face, shoulder and choker.
+
+[STYLE]
+LIGHTING LOCK: only cold silver-blue moonlight from high camera-right, soft diffusion-filter bloom on highlights, deep shadows kept dark, the left side of her face in shadow, no lighting changes. NO warm, yellow or orange light, no glowing flowers, no sparkles, no fireflies, no magic particles. LIGHT ON SKIN: the moonlight catches the fine hair along her cheek, the rim of her pointed ear and the wet edge of her lower eyelid. 1985 practical-set fantasy film still look, real actress, real costume, theatrical lighting, 35mm film grain, soft halation, slightly muted colors. NOT 3D, NOT CGI, NOT a game render.
+
+[AUDIO]
+VOICE: a Korean woman in her early 20s, low and calm, quiet close voice, cold but soft, clear Seoul pronunciation, not an announcer, not a narrator, not a voice actor, no echo, no reverb, no voice effects.
+LANGUAGE LOCK: the only spoken line is in Korean exactly as quoted. Do not translate, do not switch language, do not add extra words or lines.
+AUDIO POLICY: NO BGM throughout the entire clip. Diegetic sound only.
+AUDIO: Only the spoken line and sounds directly caused by visible actions and the place: her soft breath, the faint rustle of willow leaves when her hand leaves the branch, the hem of her gown brushing wet grass as she turns, very faint slow water from the river. No background music, no score, no soundtrack, no jingle, no chiptune, no synth melody, no music box, no chimes, no harp, no choir, no sparkle or twinkle sound effects, no cartoon boing, bloop or pop sounds, no whooshes, impact hits, risers, pads or drones. Do not add sounds to emphasize the head turn, the camera move or the reveal. NO BGM including the ending.
+
+[CONSTRAINTS]
+FRAME LOCK: 9:16 full frame, no letterbox, no borders, no on-screen text or subtitles. Exactly one person, the elf queen. Her face, hair color, crown, star earrings and choker stay identical to the references for the whole clip, no morphing. No wings, no extra jewelry, no long chain necklace.

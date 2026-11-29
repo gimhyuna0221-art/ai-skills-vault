@@ -1,0 +1,27 @@
+[REFERENCES]
+None. Text-to-video test.
+
+[SUBJECT]
+Jiwon: a Korean woman, 24, long straight black hair loosely tucked behind one ear, bare face with natural skin texture, faint dark circles, oversized faded grey cotton sweatshirt, a thin silver ring on her right index finger. Starts sitting alone at a small wooden kitchen table, both hands around a white ceramic mug, phone face-down beside it. Inner task: she has just read a message that hurt her; she wants to convince herself it does not matter, and hides that it does.
+
+[SETTING]
+A small Seoul apartment kitchen at night. Single light source: one warm tungsten pendant lamp directly above the table, camera-left of her face. Dark window behind her with faint blurred city lights. Table edge in the lower frame as the spatial anchor.
+
+[TIMELINE] 5.0s, continuous one-take, no cuts.
+0.0-2.0s: LOW ANGLE MEDIUM CLOSE-UP from table height. She stares at the face-down phone. T+0.6 — her thumb stops moving on the mug; T+1.2 — eyes drop to the phone, half a breath held; T+1.7 — jaw tightens slightly.
+2.0-5.0s: She lifts her eyes past the lens toward the dark window, exhales through the nose with a small tight smile. T+2.4 — Jiwon says in Korean, (quiet, half-whispered, smiling but tight, slow, a short pause between the two sentences): "괜차나. 진짜 괜차나." Lip sync. T+4.3 — the smile fades but stays at one corner of her mouth; she lowers the mug to the table. Final frame: medium close-up, her eyes on the window, mug resting on the table, mouth closed.
+
+[CAMERA]
+Slow steady push-in from medium close-up to close-up across the full 5 seconds, starting low at table height and rising slightly to her eye line by the end, shallow focus locked on her eyes, background lights soft bokeh. Ends framing her face and shoulders with the mug at the bottom edge.
+
+[STYLE]
+LIGHTING LOCK: warm tungsten key from above camera-left, soft falloff, deep shadow on the right side of her face, cool blue-grey spill from the dark window as a rim on her hair, medium-high contrast, no lighting changes. LIGHT ON SKIN: the warm lamp catches the fine hair on her cheek and the wet edge of her lower eyelid. 35mm film, fine grain, soft halation around the lamp, natural skin texture, muted colors.
+
+[AUDIO]
+VOICE: a Korean woman in her mid 20s, casual soft Seoul speech, half-whispered, slightly breathy and tired, close and intimate, not an announcer, not a narrator, not a voice actor.
+LANGUAGE LOCK: the only spoken line is in Korean exactly as quoted. Do not translate, do not switch language, do not add extra words or lines.
+AUDIO POLICY: NO BGM throughout the entire clip. Diegetic sound only.
+AUDIO: Only the spoken line and sounds directly caused by visible actions and the room: her soft breath, the ceramic mug lightly touching the wooden table, faint refrigerator hum in the room. No background music, no score, no soundtrack, no jingle, no chiptune, no synth melody, no music box, no chimes, no sparkle or twinkle sound effects, no cartoon boing, bloop or pop sounds, no whooshes, impact hits, risers, pads or drones. Do not add sounds to emphasize camera moves, gestures or reveals. NO BGM including the ending.
+
+[CONSTRAINTS]
+FRAME LOCK: 9:16 full frame, no letterbox, no borders, no on-screen text or subtitles. One person only. Her face stays the same for the whole clip, no morphing. No phone screen visible.
